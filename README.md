@@ -40,11 +40,11 @@
     </td>
     <td align="center" width="25%">
       <h3>🤖 Multi-Agent Workflows</h3>
-      <sub><b>PLC &amp; Campus AI</b><br/>8-agent IEC-61131-3 PLC pipeline<br/>12+ language campus RAG &amp; Telegram bot</sub>
+      <sub><b>iec-plc-copilot &amp; CampusAI-Hub</b><br/>7-agent IEC-61131-3 PLC copilot<br/>12-language campus AI &amp; Telegram bot</sub>
     </td>
     <td align="center" width="25%">
       <h3>⚡ Full-Stack &amp; Telemetry</h3>
-      <sub><b>MachinexAI &amp; Talent-Nexus</b><br/>FastAPI WebSocket CNC/3D cockpit<br/>React/TypeScript hiring &amp; proctoring SaaS</sub>
+      <sub><b>MachinexAI &amp; TalentOS-AI</b><br/>FastAPI WebSocket CNC/3D cockpit<br/>React/TypeScript hiring &amp; proctoring SaaS</sub>
     </td>
     <td align="center" width="25%">
       <h3>🐧 Audio ML &amp; Linux</h3>
@@ -71,10 +71,10 @@ flowchart LR
     CORE --> SYSTEMS["Audio ML and Linux Desktop Systems"]
 
     RAG --> TRIAGE["TRIAGE HCAD-RAG - E/R/M Decoupling and PrimeKG"]
-    AGENTS --> PLC["PLC - 8-Agent IEC-61131-3 Codegen and OpenPLC"]
-    AGENTS --> CAMPUS["campus-assistant - NLLB 12+ Languages and Telegram"]
+    AGENTS --> PLC["iec-plc-copilot - Multi-Agent IEC-61131-3 Codegen and Sim"]
+    AGENTS --> CAMPUS["CampusAI-Hub - NLLB 12-Language Campus Bot"]
     FULLSTACK --> MACHINEX["MachinexAI - FastAPI Telemetry and React Cockpit"]
-    FULLSTACK --> TALENT["Talent-Nexus - Gemini Matching and Proctored Tests"]
+    FULLSTACK --> TALENT["TalentOS-AI - AI Matching and Proctored Hiring"]
     FULLSTACK --> SITE["Nirajd071.github.io - Static Portfolio on GitHub Pages"]
     SYSTEMS --> SWAR["SwarGANStudio - AutoVC, Demucs and Streamlit"]
     SYSTEMS --> HOTSPOT["gnome-concurrent-hotspot - GNOME 45-50+ STA and AP"]
@@ -89,10 +89,10 @@ flowchart LR
 | Repository | What It Does | Core Stack |
 |---|---|---|
 | **[TRIAGE (HCAD-RAG)](https://github.com/Nirajd071/TRIAGE)** | Gated evidence selection, clinical polarity alignment & `[E; R; M]` context decoupling over StatPearls, Europe PMC, MedRAG Textbooks & PrimeKG; `82.80` Granite-3.3-8B score, `0.0%` polarity error (`n = 140`), `1.000` test `Recall@5` | `Python` `RAG` `FAISS` `ChromaDB` `SciSpacy` `SapBERT` `Ollama` `FastAPI` |
-| **[PLC](https://github.com/Nirajd071/PLC)** | 8-agent AI system (Retrieval, Planner, Generator, Validator, Debugger, Simulator, Monitor, Orchestrator) for automated IEC-61131-3 PLC code generation, safety validation & OpenPLC simulation | `Python` `FastAPI` `LangGraph` `ChromaDB` `PostgreSQL` `React` `Docker` |
+| **[iec-plc-copilot](https://github.com/Nirajd071/iec-plc-copilot)** | Multi-agent IEC-61131-3 PLC copilot (Retrieval, Planner, Generator, Validator, Debugger, Simulator, Monitor) with ChromaDB RAG, SIL checks & self-healing orchestrator | `Python` `FastAPI` `ChromaDB` `PostgreSQL` `React` `Docker` |
 | **[MachinexAI](https://github.com/Nirajd071/MachinexAI)** | Predictive maintenance technician cockpit for CNC machines & 3D printers with live WebSocket telemetry gateway, simulator, scikit-learn engine, SQLite & PDF reporting | `React` `TypeScript` `Vite` `FastAPI` `WebSockets` `scikit-learn` |
-| **[Talent-Nexus (TalentOS)](https://github.com/Nirajd071/Talent-Nexus)** | AI-powered talent acquisition platform automating PDF resume parsing, candidate match scoring, 3-strike proctored skill assessments & hiring workflows | `React 18` `TypeScript` `Node.js` `Express` `MongoDB` `Gemini API` `Docker` |
-| **[campus-assistant](https://github.com/Nirajd071/campus-assistant)** | Multilingual Campus AI assistant supporting 12+ languages via NLLB translation, script detection, web chat UI & Telegram bot across Dockerized services | `Python` `FastAPI` `NLLB` `Node.js` `PostgreSQL` `Redis` `Docker` |
+| **[TalentOS-AI](https://github.com/Nirajd071/TalentOS-AI)** | AI-powered talent acquisition platform automating PDF resume parsing, candidate match scoring, 3-strike proctored skill assessments & hiring workflows | `React 19` `TypeScript` `Node.js` `Express` `MongoDB` `Gemini API` `Docker` |
+| **[CampusAI-Hub](https://github.com/Nirajd071/CampusAI-Hub)** | Multilingual Campus AI assistant supporting 12+ languages via NLLB-200 translation, script detection, web chat UI & Telegram bot across Dockerized services | `Python` `FastAPI` `NLLB` `Node.js` `PostgreSQL` `Redis` `Docker` |
 | **[SwarGANStudio](https://github.com/Nirajd071/SwarGANStudio)** | Interactive 6-page singing-voice style transfer studio combining Demucs vocal separation, AutoVC timbre conversion, WORLD/librosa features & Griffin-Lim vocoding | `Python` `PyTorch` `Streamlit` `Demucs` `librosa` `pyworld` |
 | **[gnome-concurrent-hotspot](https://github.com/Nirajd071/gnome-concurrent-hotspot)** | GNOME Shell (45–50+) Quick Settings tile & PolicyKit/NetworkManager backend for concurrent Station + AP Wi-Fi hotspot (`wlan0` + `ap0`) on a single wireless radio | `GNOME Shell (GJS)` `Bash` `NetworkManager` `PolicyKit` `.deb` |
 | **[Nirajd071.github.io](https://github.com/Nirajd071/Nirajd071.github.io)** | Zero-build personal developer portfolio deployed via GitHub Pages at [nirajd071.github.io](https://nirajd071.github.io) alongside a preserved static `/dii/` micro-site | `HTML5` `CSS3` `GitHub Pages` `.nojekyll` |
@@ -117,10 +117,10 @@ flowchart LR
 <details>
 <summary><b>🛠️ Deep Dive: Multi-Agent, Full-Stack & Systems Repositories</b></summary>
 
-- **[PLC](https://github.com/Nirajd071/PLC):** Orchestrates 8 specialized agents (`Retrieval`, `Planner`, `Generator`, `Validator`, `Debugger`, `Simulator`, `Monitor`, `Orchestrator`) using FastAPI, LangChain/LangGraph, ChromaDB/FAISS, PostgreSQL, Redis, Modbus/OPC-UA, OpenPLC runtime, and a React/Next.js frontend.
+- **[iec-plc-copilot](https://github.com/Nirajd071/iec-plc-copilot):** Orchestrates 7 specialized agents (`Retrieval`, `Planner`, `Generator`, `Validator`, `Debugger`, `Simulator`, `Monitor`) via `WorkflowOrchestrator` and `SelfHealingOrchestrator` using FastAPI, ChromaDB RAG, PostgreSQL/SQLAlchemy, Redis, and a React 18 + MUI + Monaco UI.
 - **[MachinexAI](https://github.com/Nirajd071/MachinexAI):** Combines a React/Vite/TypeScript cockpit (`artifacts/ipm-mfds-cockpit`) with a FastAPI gateway (`backend/`), live WebSocket telemetry streaming, simulated machine fault states, scikit-learn maintenance models, SQLite storage, and ReportLab PDF export via `./start_all.sh`.
-- **[Talent-Nexus (TalentOS)](https://github.com/Nirajd071/Talent-Nexus):** Full-stack TypeScript hiring platform (`client/` + `server/`) with React 18, Tailwind CSS, shadcn/ui, Express, MongoDB/Mongoose, Google Gemini & NVIDIA NIM matching, Python `pypdf`/`pdfplumber` parsing, JWT auth, and 3-strike proctored assessments.
-- **[campus-assistant](https://github.com/Nirajd071/campus-assistant):** Multi-container architecture connecting a React frontend (`:3008`), Node.js/Express API (`:3007`), FastAPI NLLB translation/NLP service (`:8001`), PostgreSQL, Redis, and a Python Telegram bot across 12+ languages (Hindi, Bengali, Tamil, Telugu, Gujarati, Kannada, Malayalam, Punjabi, Urdu, Marathi, Nepali, English).
+- **[TalentOS-AI](https://github.com/Nirajd071/TalentOS-AI):** Full-stack TypeScript hiring platform (`client/` + `server/`) with React 19, Tailwind CSS v4, shadcn/ui, Express, MongoDB/Mongoose, Google Gemini & NVIDIA NIM matching, Python `pypdf` parsing, JWT/OAuth auth, and 3-strike proctored assessments.
+- **[CampusAI-Hub](https://github.com/Nirajd071/CampusAI-Hub):** Multi-container architecture connecting an Nginx web UI (`:3008`), Node.js/Express API (`:3007`), FastAPI NLP engine (`:8001`), standalone NLLB-200 translator (`:8002`), PostgreSQL (`:5433`), Redis (`:6380`), and a Python Telegram bot across 12 language codes.
 - **[SwarGANStudio](https://github.com/Nirajd071/SwarGANStudio):** Six interactive Streamlit workflows (`Voice Separation`, `Audio Processing`, `Model Training`, `Voice Conversion`, `Analysis & Visualization`, `Model Information`) driven by an AutoVC bottleneck encoder/decoder, WORLD/librosa mel + F0 extraction, Griffin-Lim vocoder, and Demucs/yt-dlp stem extraction.
 - **[gnome-concurrent-hotspot](https://github.com/Nirajd071/gnome-concurrent-hotspot):** Adds an independent Quick Settings tile (`extension/extension.js`, GNOME Shell 45–50+ on Wayland & X11) backed by `bin/hotspot-helper` and PolicyKit (`polkit/org.gnome.hotspot-helper.policy`) to run a frequency-matched virtual `ap0` alongside `wlan0` with `flock` locking, a 30s watchdog, live client counter, and `.deb` packaging.
 
