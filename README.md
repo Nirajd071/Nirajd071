@@ -4,9 +4,9 @@
 
 ### **AI/ML & GenAI Systems Engineer · Python/TS Backend · KPRIET '27**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-nirajd071.github.io-10B981?style=for-the-badge&logo=githubpages&logoColor=white)](https://nirajd071.github.io)
-[![Projects](https://img.shields.io/badge/Case%20Studies-Projects%20%26%20Standards-0F766E?style=for-the-badge)](https://nirajd071.github.io/projects/)
-[![Resume](https://img.shields.io/badge/Resume-PDF%20(1--Page)-2563EB?style=for-the-badge)](https://nirajd071.github.io/resume/Niraj_Kumar_Das_Resume.pdf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-nirajkumardas.com.np-10B981?style=for-the-badge&logo=githubpages&logoColor=white)](https://nirajkumardas.com.np)
+[![Projects](https://img.shields.io/badge/Case%20Studies-Projects%20%26%20Standards-0F766E?style=for-the-badge)](https://nirajkumardas.com.np/projects/)
+[![Resume](https://img.shields.io/badge/Resume-PDF%20(1--Page)-2563EB?style=for-the-badge)](https://nirajkumardas.com.np/resume/Niraj_Kumar_Das_Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Niraj%20Kumar%20Das-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nirajd071/)
 [![Email](https://img.shields.io/badge/Email-nirajd071%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nirajd071@gmail.com)
 
@@ -24,7 +24,7 @@
 ---
 
 > [!IMPORTANT]
-> **About Me:** Originally from **Janakpur, Nepal** and based in **Coimbatore, India**, I am a **B.Tech Artificial Intelligence & Data Science** undergraduate at **KPR Institute of Engineering and Technology** *(Expected May 2027 · **CGPA: 8.78 / 10**)* building first-principles AI systems across **Clinical Knowledge-Graph RAG**, **Multi-Agent Industrial Automation**, **Real-Time Predictive Telemetry**, and **Full-Stack Backends** (`Python`, `FastAPI`, `PyTorch`, `TypeScript`). Explore verified write-ups, architecture diagrams, and metrics at **[nirajd071.github.io](https://nirajd071.github.io)**.
+> **About Me:** Originally from **Janakpur, Nepal** and based in **Coimbatore, India**, I am a **B.Tech Artificial Intelligence & Data Science** undergraduate at **KPR Institute of Engineering and Technology** *(Expected May 2027 · **CGPA: 8.78 / 10**)* building first-principles AI systems across **Clinical Knowledge-Graph RAG**, **Multi-Agent Industrial Automation**, **Real-Time Predictive Telemetry**, and **Full-Stack Backends** (`Python`, `FastAPI`, `PyTorch`, `TypeScript`). Explore verified write-ups, architecture diagrams, and metrics at **[nirajkumardas.com.np](https://nirajkumardas.com.np)**.
 
 ---
 
@@ -36,19 +36,19 @@
   <tr>
     <td align="center" width="25%">
       <h3>🩺 Clinical &amp; Domain RAG</h3>
-      <sub><b><a href="https://nirajd071.github.io/projects/triage/">TRIAGE · HCAD-RAG</a></b><br/>82.80 overall on Granite-3.3-8B<br/>0.0% polarity error (140 queries) · 1.000 Recall@5</sub>
+      <sub><b><a href="https://nirajkumardas.com.np/projects/triage/">TRIAGE · HCAD-RAG</a></b><br/>82.80 overall on Granite-3.3-8B<br/>0.0% polarity error (140 queries) · 1.000 Recall@5</sub>
     </td>
     <td align="center" width="25%">
       <h3>🤖 Multi-Agent Workflows</h3>
-      <sub><b><a href="https://nirajd071.github.io/projects/iec-plc-copilot/">iec-plc-copilot</a> &amp; <a href="https://nirajd071.github.io/projects/campusai-hub/">CampusAI</a></b><br/>7-agent IEC-61131-3 PLC copilot<br/>12-language campus AI &amp; Telegram bot</sub>
+      <sub><b><a href="https://nirajkumardas.com.np/projects/iec-plc-copilot/">iec-plc-copilot</a> &amp; <a href="https://nirajkumardas.com.np/projects/campusai-hub/">CampusAI</a></b><br/>7-agent IEC-61131-3 PLC copilot<br/>12-language campus AI &amp; Telegram bot</sub>
     </td>
     <td align="center" width="25%">
       <h3>⚡ Full-Stack &amp; Telemetry</h3>
-      <sub><b><a href="https://nirajd071.github.io/projects/machinex-ai/">MachinexAI</a> &amp; <a href="https://nirajd071.github.io/projects/talentos-ai/">TalentOS-AI</a></b><br/>FastAPI WebSocket CNC/3D cockpit<br/>React/TypeScript hiring &amp; proctoring SaaS</sub>
+      <sub><b><a href="https://nirajkumardas.com.np/projects/machinex-ai/">MachinexAI</a> &amp; <a href="https://nirajkumardas.com.np/projects/talentos-ai/">TalentOS-AI</a></b><br/>FastAPI WebSocket CNC/3D cockpit<br/>React/TypeScript hiring &amp; proctoring SaaS</sub>
     </td>
     <td align="center" width="25%">
       <h3>🐧 Audio ML &amp; Linux</h3>
-      <sub><b><a href="https://nirajd071.github.io/projects/swargan-studio/">SwarGANStudio</a> &amp; <a href="https://nirajd071.github.io/projects/gnome-concurrent-hotspot/">GNOME</a></b><br/>AutoVC + Demucs voice conversion<br/>Single-radio concurrent STA+AP Wi-Fi tile</sub>
+      <sub><b><a href="https://nirajkumardas.com.np/projects/swargan-studio/">SwarGANStudio</a> &amp; <a href="https://nirajkumardas.com.np/projects/gnome-concurrent-hotspot/">GNOME</a></b><br/>AutoVC + Demucs voice conversion<br/>Single-radio concurrent STA+AP Wi-Fi tile</sub>
     </td>
   </tr>
 </table>
@@ -75,7 +75,7 @@ flowchart LR
     AGENTS --> CAMPUS["CampusAI-Hub - NLLB 12-Language Campus Bot"]
     FULLSTACK --> MACHINEX["MachinexAI - FastAPI Telemetry and React Cockpit"]
     FULLSTACK --> TALENT["TalentOS-AI - AI Matching and Proctored Hiring"]
-    FULLSTACK --> SITE["nirajd071.github.io - Next.js Portfolio and Case Studies"]
+    FULLSTACK --> SITE["nirajkumardas.com.np - Next.js Portfolio and Case Studies"]
     SYSTEMS --> SWAR["SwarGANStudio - AutoVC, Demucs and Streamlit"]
     SYSTEMS --> HOTSPOT["gnome-concurrent-hotspot - GNOME 45-50+ STA and AP"]
 ```
@@ -88,14 +88,14 @@ flowchart LR
 
 | Repository | Portfolio Case Study | What It Does | Core Stack |
 |---|---|---|---|
-| **[TRIAGE (HCAD-RAG)](https://github.com/Nirajd071/TRIAGE)** | **[Case Study](https://nirajd071.github.io/projects/triage/)** | Gated evidence selection, clinical polarity alignment & `[E; R; M]` context decoupling over StatPearls, Europe PMC, MedRAG & PrimeKG (`82.80` Granite score, `0.0%` polarity error, `43` pytest suites) | `Python` `RAG` `FAISS` `ChromaDB` `SciSpacy` `SapBERT` `Ollama` |
-| **[iec-plc-copilot](https://github.com/Nirajd071/iec-plc-copilot)** | **[Case Study](https://nirajd071.github.io/projects/iec-plc-copilot/)** | 7-agent IEC-61131-3 PLC copilot (`Retrieval`, `Planner`, `Generator`, `Validator`, `Debugger`, `Simulator`, `Monitor`) with ChromaDB RAG, 5-layer SIL checks & self-healing loop | `Python` `FastAPI` `ChromaDB` `PostgreSQL` `React` `Docker` |
-| **[MachinexAI](https://github.com/Nirajd071/MachinexAI)** | **[Case Study](https://nirajd071.github.io/projects/machinex-ai/)** | Predictive maintenance technician cockpit for CNC machines & 3D printers with live WebSocket telemetry, IsolationForest/RF scoring, ISO 10816-3 checks & PDF work orders | `React` `TypeScript` `Vite` `FastAPI` `WebSockets` `scikit-learn` |
-| **[TalentOS-AI](https://github.com/Nirajd071/TalentOS-AI)** | **[Case Study](https://nirajd071.github.io/projects/talentos-ai/)** | AI-powered talent acquisition SaaS automating PDF resume parsing, 13 NVIDIA NIM workflows, PII redaction (`stripPIIForAI`) & 3-strike proctored exams | `React 19` `TypeScript` `Node.js` `Express` `MongoDB` `Docker` |
-| **[CampusAI-Hub](https://github.com/Nirajd071/CampusAI-Hub)** | **[Case Study](https://nirajd071.github.io/projects/campusai-hub/)** | Multilingual Campus AI assistant supporting 12 languages via NLLB-200 microservice, 4-stage script detection, web chat UI & Telegram bot across 7 Docker services | `Python` `FastAPI` `NLLB-200` `Node.js` `PostgreSQL` `Redis` |
-| **[SwarGANStudio](https://github.com/Nirajd071/SwarGANStudio)** | **[Case Study](https://nirajd071.github.io/projects/swargan-studio/)** | Interactive 6-page singing-voice style transfer studio combining Demucs vocal separation, AutoVC timbre conversion & WORLD/librosa acoustic features | `Python` `PyTorch` `Streamlit` `Demucs` `librosa` `pyworld` |
-| **[gnome-concurrent-hotspot](https://github.com/Nirajd071/gnome-concurrent-hotspot)** | **[Case Study](https://nirajd071.github.io/projects/gnome-concurrent-hotspot/)** | GNOME Shell (45–50+) Quick Settings tile & PolicyKit/NetworkManager backend for simultaneous Station + Virtual AP Wi-Fi (`wlan0` + `ap0`) on a single radio | `GNOME Shell (GJS)` `Bash` `NetworkManager` `PolicyKit` `.deb` |
-| **[Nirajd071.github.io](https://github.com/Nirajd071/Nirajd071.github.io)** | **[Live Site](https://nirajd071.github.io)** | Next.js 14 (static export) + Tailwind CSS engineering portfolio with filterable projects, case studies, technical notes & 1-page résumé | `Next.js 14` `TypeScript` `Tailwind CSS` `GitHub Actions` |
+| **[TRIAGE (HCAD-RAG)](https://github.com/Nirajd071/TRIAGE)** | **[Case Study](https://nirajkumardas.com.np/projects/triage/)** | Gated evidence selection, clinical polarity alignment & `[E; R; M]` context decoupling over StatPearls, Europe PMC, MedRAG & PrimeKG (`82.80` Granite score, `0.0%` polarity error, `43` pytest suites) | `Python` `RAG` `FAISS` `ChromaDB` `SciSpacy` `SapBERT` `Ollama` |
+| **[iec-plc-copilot](https://github.com/Nirajd071/iec-plc-copilot)** | **[Case Study](https://nirajkumardas.com.np/projects/iec-plc-copilot/)** | 7-agent IEC-61131-3 PLC copilot (`Retrieval`, `Planner`, `Generator`, `Validator`, `Debugger`, `Simulator`, `Monitor`) with ChromaDB RAG, 5-layer SIL checks & self-healing loop | `Python` `FastAPI` `ChromaDB` `PostgreSQL` `React` `Docker` |
+| **[MachinexAI](https://github.com/Nirajd071/MachinexAI)** | **[Case Study](https://nirajkumardas.com.np/projects/machinex-ai/)** | Predictive maintenance technician cockpit for CNC machines & 3D printers with live WebSocket telemetry, IsolationForest/RF scoring, ISO 10816-3 checks & PDF work orders | `React` `TypeScript` `Vite` `FastAPI` `WebSockets` `scikit-learn` |
+| **[TalentOS-AI](https://github.com/Nirajd071/TalentOS-AI)** | **[Case Study](https://nirajkumardas.com.np/projects/talentos-ai/)** | AI-powered talent acquisition SaaS automating PDF resume parsing, 13 NVIDIA NIM workflows, PII redaction (`stripPIIForAI`) & 3-strike proctored exams | `React 19` `TypeScript` `Node.js` `Express` `MongoDB` `Docker` |
+| **[CampusAI-Hub](https://github.com/Nirajd071/CampusAI-Hub)** | **[Case Study](https://nirajkumardas.com.np/projects/campusai-hub/)** | Multilingual Campus AI assistant supporting 12 languages via NLLB-200 microservice, 4-stage script detection, web chat UI & Telegram bot across 7 Docker services | `Python` `FastAPI` `NLLB-200` `Node.js` `PostgreSQL` `Redis` |
+| **[SwarGANStudio](https://github.com/Nirajd071/SwarGANStudio)** | **[Case Study](https://nirajkumardas.com.np/projects/swargan-studio/)** | Interactive 6-page singing-voice style transfer studio combining Demucs vocal separation, AutoVC timbre conversion & WORLD/librosa acoustic features | `Python` `PyTorch` `Streamlit` `Demucs` `librosa` `pyworld` |
+| **[gnome-concurrent-hotspot](https://github.com/Nirajd071/gnome-concurrent-hotspot)** | **[Case Study](https://nirajkumardas.com.np/projects/gnome-concurrent-hotspot/)** | GNOME Shell (45–50+) Quick Settings tile & PolicyKit/NetworkManager backend for simultaneous Station + Virtual AP Wi-Fi (`wlan0` + `ap0`) on a single radio | `GNOME Shell (GJS)` `Bash` `NetworkManager` `PolicyKit` `.deb` |
+| **[Nirajd071.github.io](https://github.com/Nirajd071/Nirajd071.github.io)** | **[Live Site](https://nirajkumardas.com.np)** | Next.js 14 (static export) + Tailwind CSS engineering portfolio with filterable projects, case studies, technical notes & 1-page résumé | `Next.js 14` `TypeScript` `Tailwind CSS` `GitHub Actions` |
 
 <details>
 <summary><b>🔬 Deep Dive: TRIAGE (HCAD-RAG) Verified Benchmarks & Architecture</b></summary>
@@ -117,12 +117,12 @@ flowchart LR
 <details>
 <summary><b>🛠️ Deep Dive: Multi-Agent, Full-Stack & Systems Repositories</b></summary>
 
-- **[iec-plc-copilot](https://nirajd071.github.io/projects/iec-plc-copilot/):** Orchestrates 7 specialized agents (`Retrieval`, `Planner`, `Generator`, `Validator`, `Debugger`, `Simulator`, `Monitor`) via `WorkflowOrchestrator` and `SelfHealingOrchestrator` using FastAPI, ChromaDB RAG, PostgreSQL/SQLAlchemy, Redis, and a React 18 + MUI + Monaco UI.
-- **[MachinexAI](https://nirajd071.github.io/projects/machinex-ai/):** Combines a React/Vite/TypeScript cockpit (`artifacts/ipm-mfds-cockpit`) with a FastAPI gateway (`backend/`), live WebSocket telemetry streaming, simulated machine fault states, scikit-learn maintenance models, SQLite WAL storage, and ReportLab PDF export via `./start_all.sh`.
-- **[TalentOS-AI](https://nirajd071.github.io/projects/talentos-ai/):** Full-stack TypeScript hiring platform (`client/` + `server/`) with React 19, Tailwind CSS v4, shadcn/ui, Express, MongoDB/Mongoose, 13 NVIDIA NIM workflows, `stripPIIForAI` privacy redaction, JWT/OAuth auth, and 3-strike proctored assessments.
-- **[CampusAI-Hub](https://nirajd071.github.io/projects/campusai-hub/):** Multi-container architecture connecting an Nginx web UI (`:3008`), Node.js/Express API (`:3007`), FastAPI NLP engine (`:8001`), standalone NLLB-200 translator (`:8002`), PostgreSQL (`:5433`), Redis (`:6380`), and a Python Telegram bot across 12 languages.
-- **[SwarGANStudio](https://nirajd071.github.io/projects/swargan-studio/):** Six interactive Streamlit workflows (`Voice Separation`, `Audio Processing`, `Model Training`, `Voice Conversion`, `Analysis & Visualization`, `Model Information`) driven by an AutoVC bottleneck encoder/decoder, WORLD/librosa mel + F0 extraction, Griffin-Lim vocoder, and Demucs/yt-dlp stem extraction.
-- **[gnome-concurrent-hotspot](https://nirajd071.github.io/projects/gnome-concurrent-hotspot/):** Adds an independent Quick Settings tile (`extension/extension.js`, GNOME Shell 45–50+ on Wayland & X11) backed by `bin/hotspot-helper` and PolicyKit (`polkit/org.gnome.hotspot-helper.policy`) to run a frequency-matched virtual `ap0` alongside `wlan0` with `flock` locking, a 30s watchdog, live client counter, and `.deb` packaging.
+- **[iec-plc-copilot](https://nirajkumardas.com.np/projects/iec-plc-copilot/):** Orchestrates 7 specialized agents (`Retrieval`, `Planner`, `Generator`, `Validator`, `Debugger`, `Simulator`, `Monitor`) via `WorkflowOrchestrator` and `SelfHealingOrchestrator` using FastAPI, ChromaDB RAG, PostgreSQL/SQLAlchemy, Redis, and a React 18 + MUI + Monaco UI.
+- **[MachinexAI](https://nirajkumardas.com.np/projects/machinex-ai/):** Combines a React/Vite/TypeScript cockpit (`artifacts/ipm-mfds-cockpit`) with a FastAPI gateway (`backend/`), live WebSocket telemetry streaming, simulated machine fault states, scikit-learn maintenance models, SQLite WAL storage, and ReportLab PDF export via `./start_all.sh`.
+- **[TalentOS-AI](https://nirajkumardas.com.np/projects/talentos-ai/):** Full-stack TypeScript hiring platform (`client/` + `server/`) with React 19, Tailwind CSS v4, shadcn/ui, Express, MongoDB/Mongoose, 13 NVIDIA NIM workflows, `stripPIIForAI` privacy redaction, JWT/OAuth auth, and 3-strike proctored assessments.
+- **[CampusAI-Hub](https://nirajkumardas.com.np/projects/campusai-hub/):** Multi-container architecture connecting an Nginx web UI (`:3008`), Node.js/Express API (`:3007`), FastAPI NLP engine (`:8001`), standalone NLLB-200 translator (`:8002`), PostgreSQL (`:5433`), Redis (`:6380`), and a Python Telegram bot across 12 languages.
+- **[SwarGANStudio](https://nirajkumardas.com.np/projects/swargan-studio/):** Six interactive Streamlit workflows (`Voice Separation`, `Audio Processing`, `Model Training`, `Voice Conversion`, `Analysis & Visualization`, `Model Information`) driven by an AutoVC bottleneck encoder/decoder, WORLD/librosa mel + F0 extraction, Griffin-Lim vocoder, and Demucs/yt-dlp stem extraction.
+- **[gnome-concurrent-hotspot](https://nirajkumardas.com.np/projects/gnome-concurrent-hotspot/):** Adds an independent Quick Settings tile (`extension/extension.js`, GNOME Shell 45–50+ on Wayland & X11) backed by `bin/hotspot-helper` and PolicyKit (`polkit/org.gnome.hotspot-helper.policy`) to run a frequency-matched virtual `ap0` alongside `wlan0` with `flock` locking, a 30s watchdog, live client counter, and `.deb` packaging.
 
 </details>
 
@@ -156,7 +156,7 @@ flowchart LR
 </table>
 
 > [!TIP]
-> Browse interactive case studies, architecture breakdowns, technical notes, and the live 1-page résumé at **[nirajd071.github.io](https://nirajd071.github.io)** ([source repo](https://github.com/Nirajd071/Nirajd071.github.io)).
+> Browse interactive case studies, architecture breakdowns, technical notes, and the live 1-page résumé at **[nirajkumardas.com.np](https://nirajkumardas.com.np)** ([source repo](https://github.com/Nirajd071/Nirajd071.github.io)).
 
 ---
 
@@ -181,11 +181,11 @@ flowchart LR
 <details>
 <summary><b>📇 Direct Links &amp; Profiles</b></summary>
 
-- **Portfolio:** [nirajd071.github.io](https://nirajd071.github.io)
-- **About &amp; Credentials:** [nirajd071.github.io/about/](https://nirajd071.github.io/about/)
-- **Projects &amp; Standards:** [nirajd071.github.io/projects/](https://nirajd071.github.io/projects/)
-- **Technical Notes:** [nirajd071.github.io/blog/](https://nirajd071.github.io/blog/)
-- **Résumé PDF:** [nirajd071.github.io/resume/Niraj_Kumar_Das_Resume.pdf](https://nirajd071.github.io/resume/Niraj_Kumar_Das_Resume.pdf)
+- **Portfolio:** [nirajkumardas.com.np](https://nirajkumardas.com.np)
+- **About &amp; Credentials:** [nirajkumardas.com.np/about/](https://nirajkumardas.com.np/about/)
+- **Projects &amp; Standards:** [nirajkumardas.com.np/projects/](https://nirajkumardas.com.np/projects/)
+- **Technical Notes:** [nirajkumardas.com.np/blog/](https://nirajkumardas.com.np/blog/)
+- **Résumé PDF:** [nirajkumardas.com.np/resume/Niraj_Kumar_Das_Resume.pdf](https://nirajkumardas.com.np/resume/Niraj_Kumar_Das_Resume.pdf)
 - **GitHub:** [github.com/Nirajd071](https://github.com/Nirajd071)
 - **LinkedIn:** [linkedin.com/in/nirajd071](https://www.linkedin.com/in/nirajd071/)
 - **Email:** [nirajd071@gmail.com](mailto:nirajd071@gmail.com)
